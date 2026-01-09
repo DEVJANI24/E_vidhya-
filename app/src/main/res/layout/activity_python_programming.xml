@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvCourseTitle4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to python Development "
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:paddingBottom="12dp" />
+
+        <!-- Image 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="190dp"
+                android:layout_height="110dp"
+                android:src="@drawable/python_1"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/CircleImage"/>
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:layout_marginStart="16dp"
+                android:src="@drawable/python_2"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/CircleImage"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Python was created in 1991 with a focus on code readability and its ability to express concepts in fewer lines of code.
+
+Variable types are determined automatically at runtime, simplifying code writing.
+Supports multiple programming paradigms, including object-oriented, functional and procedural programming.
+Understanding Hello World Program in Python
+The following is a simple program that displays the message “Hello, World!” on the screen.
+ndentation in Python
+In Python, Indentation is used to define blocks of code. It tells the Python interpreter that a group of statements belongs to a specific block. All statements with the same level of indentation are considered part of the same block. Indentation is achieved using whitespace (spaces or tabs) at the beginning of each line. The most common convention is to use 4 spaces or a tab, per level of indentation.
+n Python, a string is a sequence of characters enclosed in quotes. It can include letters, numbers, symbols or spaces. Since Python has no separate character type, even a single character is treated as a string with length one. Strings are widely used for text handling and manipulation."
+            tools:ignore="HardcodedText"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+   >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvCourseTitle1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Data Science"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:paddingBottom="12dp" />
+
+    <!-- Image 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/data_science_1"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/CircleImage"/>
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginStart="16dp"
+            android:src="@drawable/data_science_2"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/CircleImage"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data science is a multidisciplinary field using statistics, computer science, and domain knowledge to extract insights, patterns, and knowledge from vast amounts of data to inform decisions, build predictive models, and solve complex problems, combining techniques like programming (Python/R), math, and AI to uncover trends and create data-driven solutions for various industries. It's about turning raw data into meaningful information through processes like collection, cleaning, analysis, visualization, and building predictive systems./ Core Concepts and Disciplines
+Statistics and Math: Essential for understanding data distributions, relationships, and building models (e.g., probability, regression).
+Computer Science: Involves programming (Python, R), algorithms, databases, and machine learning.
+Domain Expertise: Understanding the specific industry (e.g., finance, healthcare) to ask the right questions and interpret results.
+Machine Learning (ML): Using algorithms to find patterns and make predictions, a core part of data science./
+The Data Science Process
+Data Collection and Acquisition: Gathering data from various sources (web, sensors, databases).
+Data Cleaning and Preparation (Wrangling): Handling missing values, inconsistencies, and formatting data for analysis.
+Exploratory Data Analysis (EDA): Discovering patterns and trends through visualization and statistical summaries.
+Modeling and Analysis: Applying ML algorithms for prediction or classification.
+Visualization and Communication: Presenting findings clearly to stakeholders.
+Deployment and Feedback: Putting models into production and refining them. "
+        tools:ignore="HardcodedText"
+        android:textSize="16sp"
+        android:lineSpacingExtra="6dp"/>
+    </LinearLayout>
+</ScrollView>
